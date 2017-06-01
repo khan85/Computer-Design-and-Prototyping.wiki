@@ -1,1 +1,1 @@
-Fully functional
+.
